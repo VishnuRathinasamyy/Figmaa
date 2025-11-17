@@ -1,0 +1,17 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# macOS
+.DS_Store
+
+# Node (if any build tools)
+node_modules/
+
+# IDEs
+.vscode/
+.idea/
+
+# logs/temp
+*.log
+*.tmp
